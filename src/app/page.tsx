@@ -41,7 +41,7 @@ export default function Home() {
       <nav className="fixed top-0 w-full z-50 glass-panel border-b border-white/5">
         <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
           <div className="text-xl font-bold font-headline tracking-tighter text-white">
-            EF // <span className="text-primary neon-glow">FUNDZ</span>
+            emma_fz
           </div>
           <div className="hidden md:flex gap-8 items-center text-sm font-headline tracking-wide uppercase">
             <Link href="#projects" className="text-muted-foreground hover:text-primary transition-colors">Proof</Link>
@@ -49,10 +49,7 @@ export default function Home() {
             <Link href="#stack" className="text-muted-foreground hover:text-primary transition-colors">Stack</Link>
             <Link href="#process" className="text-muted-foreground hover:text-primary transition-colors">Process</Link>
           </div>
-          <Button variant="outline" className="border-primary/20 text-primary hover:bg-primary/10 gap-2 font-headline text-xs uppercase tracking-widest hidden sm:flex">
-            <Terminal className="w-4 h-4" />
-            Connect Terminal
-          </Button>
+          <div className="w-10 sm:hidden"></div> {/* Spacer for mobile alignment if needed */}
         </div>
       </nav>
 
@@ -281,7 +278,7 @@ export default function Home() {
       <footer className="py-12 px-6 border-t border-white/5 bg-background">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="text-xl font-bold font-headline tracking-tighter">
-            EF // <span className="text-primary neon-glow">FUNDZ</span>
+            emma_fz
           </div>
           <div className="flex gap-8 text-xs font-headline uppercase tracking-widest text-muted-foreground">
             <Link href="#" className="hover:text-primary transition-colors">GitHub</Link>
