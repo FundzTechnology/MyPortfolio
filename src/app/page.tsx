@@ -1,4 +1,3 @@
-
 import Image from "next/image";
 import Link from "next/link";
 import { 
@@ -25,7 +24,6 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { ContactAssistant } from "@/components/ContactAssistant";
 import { Toaster } from "@/components/ui/toaster";
 
 export default function Home() {
@@ -49,7 +47,7 @@ export default function Home() {
             <Link href="#stack" className="text-muted-foreground hover:text-primary transition-colors">Stack</Link>
             <Link href="#process" className="text-muted-foreground hover:text-primary transition-colors">Process</Link>
           </div>
-          <div className="w-10 sm:hidden"></div> {/* Spacer for mobile alignment if needed */}
+          <div className="w-10 sm:hidden"></div>
         </div>
       </nav>
 
@@ -268,9 +266,6 @@ export default function Home() {
                 </Link>
               </Button>
             </div>
-
-            {/* AI Assistant Integration */}
-            <ContactAssistant />
           </div>
         </section>
       </main>
