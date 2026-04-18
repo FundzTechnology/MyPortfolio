@@ -275,10 +275,32 @@ export default function Home() {
           <div className="text-xl font-bold font-headline tracking-tighter">
             emma_fz
           </div>
-          <div className="flex gap-8 text-xs font-headline uppercase tracking-widest text-muted-foreground">
-            <Link href="#" className="hover:text-primary transition-colors">GitHub</Link>
-            <Link href="#" className="hover:text-primary transition-colors">Smart Contracts</Link>
-            <Link href="#" className="hover:text-primary transition-colors">Architecture</Link>
+          <div className="flex gap-6 items-center">
+            <Link 
+              href="https://x.com/fundztechnology" 
+              target="_blank" 
+              className="text-muted-foreground hover:text-primary transition-colors p-2"
+              aria-label="X (Twitter)"
+            >
+              <Twitter className="w-5 h-5" />
+            </Link>
+            <Link 
+              href="https://www.tiktok.com/@fundztechnology" 
+              target="_blank" 
+              className="text-muted-foreground hover:text-primary transition-colors p-2"
+              aria-label="TikTok"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
+                <path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.03 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.33-2.73 1.01-5.45 3.33-6.76.88-.53 1.88-.78 2.9-.83v4.17c-.45.06-.9.22-1.28.47-.94.66-1.4 1.76-1.4 2.88 0 1.1.44 2.16 1.25 2.92.83.74 1.98 1.11 3.07 1.03 1.23-.04 2.37-.8 2.88-1.92.27-.57.35-1.2.36-1.83V0h.02z"/>
+              </svg>
+            </Link>
+            <Link 
+              href="mailto:fundztechnology@gmail.com" 
+              className="text-muted-foreground hover:text-primary transition-colors p-2"
+              aria-label="Email"
+            >
+              <Mail className="w-5 h-5" />
+            </Link>
           </div>
           <p className="text-muted-foreground text-[10px] font-body uppercase tracking-widest opacity-40">
             © 2024 Emmanuel Fundz. Engineered for High-Frequency Performance.
