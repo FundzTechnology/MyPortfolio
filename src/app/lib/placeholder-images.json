@@ -1,0 +1,29 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-ui",
+      "description": "Sleek dark mode cryptocurrency trading terminal dashboard with neon blue charts",
+      "imageUrl": "https://picsum.photos/seed/trading-ui/800/600",
+      "imageHint": "trading dashboard"
+    },
+    {
+      "id": "project-wallet-tracker",
+      "description": "Wallet tracker dashboard with real-time PnL charts",
+      "imageUrl": "https://picsum.photos/seed/wallet/600/400",
+      "imageHint": "crypto wallet"
+    },
+    {
+      "id": "project-whale-bot",
+      "description": "Telegram bot interface showing whale movement alerts",
+      "imageUrl": "https://picsum.photos/seed/whale/600/400",
+      "imageHint": "terminal bot"
+    },
+    {
+      "id": "project-dex-aggregator",
+      "description": "DEX aggregator interface with optimal routing visualization",
+      "imageUrl": "https://picsum.photos/seed/dex/600/400",
+      "imageHint": "trading charts"
+    }
+  ]
+}
